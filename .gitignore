@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sanal ortam
+.venv/
+venv/
+
+# Eğitilen modeller (büyük dosyalar, repoya koyma)
+modeller/
+*.keras
+*.h5
+
+# Editör / sistem
+.vscode/
+.DS_Store
+Thumbs.db
